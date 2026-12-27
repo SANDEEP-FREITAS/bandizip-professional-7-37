@@ -62,3 +62,4 @@ Turn on the shell integration and set your default extraction behavior to "separ
 Bandizip is a product of Bandisoft. Windows is a trademark of Microsoft. This page is an independent write-up based on hands-on use and is not affiliated with or endorsed by the vendor.
 
 <!-- m:2bd656a8d5 -->
+
